@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Formulaire HTML5 Complet</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- HEADER -->
+  <header>
+    <div class="badge">✦ HTML5 + CSS3 + JavaScript</div>
+    <h1>Formulaire HTML5 Complet</h1>
+    <p>Tous les types de champs · 3 fonctions JavaScript · Design CSS3</p>
+  </header>
+
+  <!-- ===== SECTION 1 : CHAMPS TEXTUELS ===== -->
+  <div class="section">
+    <div class="section-title"><span>📝</span> Champs Textuels</div>
+    <div class="grid">
+      <div class="field">
+        <label for="f-text">Nom</label>
+        <input type="text" id="f-text" placeholder="Votre nom" />
+      </div>
+      <div class="field">
+        <label for="f-password">password</label>
+        <input type="password" id="f-password" placeholder="••••••••" />
+      </div>
+      <div class="field">
+        <label for="f-email">email</label>
+        <input type="email" id="f-email" placeholder="exemple@mail.com" />
+      </div>
+      <div class="field">
+        <label for="f-url">url</label>
+        <input type="url" id="f-url" placeholder="https://exemple.com" />
+      </div>
+      <div class="field">
+        <label for="f-tel">tel</label>
+        <input type="tel" id="f-tel" placeholder="+237 6xx xxx xxx" />
+      </div>
+      <div class="field">
+        <label for="f-search">search</label>
+        <input type="search" id="f-search" placeholder="Rechercher…" />
+      </div>
+      <div class="field full">
+        <label for="f-textarea">textarea</label>
+        <textarea id="f-textarea" placeholder="Saisissez votre message ici…"></textarea>
+      </div>
+      <div class="field full">
+        <label for="f-autocomplete">autocomplete (datalist)</label>
+        <input type="text" id="f-autocomplete" list="pays-list" placeholder="Commencez à taper…" />
+        <datalist id="pays-list">
+          <option value="Cameroun"/>
+          <option value="France"/>
+          <option value="Sénégal"/>
+          <option value="Côte d'Ivoire"/>
+          <option value="Canada"/>
+          <option value="Belgique"/>
+        </datalist>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SECTION 2 : CHAMPS NUMÉRIQUES & DATE ===== -->
+  <div class="section">
+    <div class="section-title"><span>🔢</span> Numériques &amp; Date/Heure</div>
+    <div class="grid">
+      <div class="field">
+        <label for="f-number">number</label>
+        <input type="number" id="f-number" min="0" max="9999" step="1" value="100" />
+      </div>
+      <div class="field">
+        <label for="f-date">date</label>
+        <input type="date" id="f-date" />
+      </div>
+      <div class="field">
+        <label for="f-time">time</label>
+        <input type="time" id="f-time" />
+      </div>
+      <div class="field">
+        <label for="f-datetime">datetime-local</label>
+        <input type="datetime-local" id="f-datetime" />
+      </div>
+      <div class="field">
+        <label for="f-month">month</label>
+        <input type="month" id="f-month" />
+      </div>
+      <div class="field">
+        <label for="f-week">week</label>
+        <input type="week" id="f-week" />
+      </div>
+      <div class="field full">
+        <label for="f-range">range &nbsp;<span class="range-val" id="range-display">50</span></label>
+        <div class="range-wrap">
+          <input type="range" id="f-range" min="0" max="100" value="50"
+                 oninput="document.getElementById('range-display').textContent = this.value" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== SECTION 3 : SÉLECTION, FICHIER, COULEUR ===== -->
+  <div class="section">
+    <div class="section-title"><span>🎨</span> Sélection, Fichier &amp; Couleur</div>
+    <div class="grid">
+      <div class="field">
+        <label for="f-select">select</label>
+        <select id="f-select">
+          <option value="">-- Choisir --</option>
+          <option value="dev">Développeur</option>
+          <option value="design">Designer</option>
+          <option value="pm">Chef de Projet</option>
+          <option value="data">Data Analyst</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-select-multi">select multiple</label>
+        <select id="f-select-multi" multiple size="4">
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="js">JavaScript</option>
+          <option value="php">PHP</option>
+          <option value="python">Python</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-color">color</label>
+        <input type="color" id="f-color" value="#00e5a0" />
+      </div>
+      <div class="field">
+        <label for="f-file">file</label>
+        <input type="file" id="f-file" accept="image/*,.pdf" />
+      </div>
+      <div class="field full">
+        <label for="f-file-multi">file multiple</label>
+        <input type="file" id="f-file-multi" multiple />
+      </div>
+    </div>
+
+    <hr/>
+
+    <!-- FIELDSET CHECKBOX / RADIO -->
+    <div class="grid">
+      <div class="field">
+        <fieldset>
+          <legend>Checkbox</legend>
+          <div class="check-group">
+            <label><input type="checkbox" name="tech" value="html" checked /> HTML</label>
+            <label><input type="checkbox" name="tech" value="css" /> CSS</label>
+            <label><input type="checkbox" name="tech" value="js" /> JS</label>
+            <label><input type="checkbox" name="tech" value="php" /> PHP</label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="field">
+        <fieldset>
+          <legend>Radio</legend>
+          <div class="radio-group">
+            <label><input type="radio" name="niveau" value="debutant" /> Débutant</label>
+            <label><input type="radio" name="niveau" value="inter" checked /> Intermédiaire</label>
+            <label><input type="radio" name="niveau" value="avance" /> Avancé</label>
+          </div>
+        </fieldset>
+      </div>
+    </div>
+
+    <hr/>
+
+    <!-- PROGRESS / METER / HIDDEN / IMAGE / SUBMIT / RESET / BUTTON -->
+    <div class="grid">
+      <div class="field">
+        <label>progress</label>
+        <progress value="70" max="100"></progress>
+        <small style="color:var(--muted);font-size:0.7rem;margin-top:0.3rem;">70 / 100</small>
+      </div>
+      <div class="field">
+        <label>meter</label>
+        <meter value="0.6" min="0" max="1" low="0.3" high="0.7" optimum="0.9"></meter>
+        <small style="color:var(--muted);font-size:0.7rem;margin-top:0.3rem;">Niveau : 60%</small>
+      </div>
+      <div class="field">
+        <label>hidden (valeur cachée)</label>
+        <input type="hidden" id="f-hidden" value="TOKEN-CSRF-XYZ789" />
+        <small style="color:var(--muted);font-size:0.7rem;">Non visible, valeur : TOKEN-CSRF-XYZ789</small>
+      </div>
+    </div>
+
+    <hr/>
+    <details>
+      <summary>▸ Voir les boutons de formulaire</summary>
+      <div class="btn-row" style="margin-top:1rem;">
+        <button type="submit" class="btn btn-primary">submit</button>
+        <button type="reset"  class="btn btn-danger">reset</button>
+        <button type="button" class="btn btn-outline">button</button>
+        <input type="image" src="https://via.placeholder.com/80x36/00e5a0/000?text=image" alt="image button" style="border-radius:8px;cursor:pointer;" />
+      </div>
+    </details>
+  </div>
+
+  <!-- ===== SECTION 4 : 3 FONCTIONS JAVASCRIPT ===== -->
+  <div class="section">
+    <div class="section-title"><span>⚡</span> 3 Fonctions JavaScript</div>
+
+    <!-- Fn1 : Taxe -->
+    <fieldset style="margin-bottom:1.5rem;">
+      <legend>① Calcul de taxe (17%)</legend>
+      <div class="grid" style="margin-top:0.75rem;">
+        <div class="field">
+          <label for="prix-input">Prix de l'article (FCFA)</label>
+          <input type="number" id="prix-input" placeholder="ex : 5000" min="0" step="any" />
+        </div>
+        <div class="field" style="justify-content:flex-end;">
+          <button class="btn btn-primary" onclick="calculerTaxe()">Calculer la taxe</button>
+        </div>
+      </div>
+      <div class="output-grid">
+        <div class="output-box">
+          <h3>Prix HT</h3>
+          <div class="output-val" id="out-ht">—</div>
+        </div>
+        <div class="output-box">
+          <h3>Taxe (17%)</h3>
+          <div class="output-val" id="out-taxe">—</div>
+        </div>
+        <div class="output-box">
+          <h3>Prix TTC</h3>
+          <div class="output-val" id="out-ttc">—</div>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Fn2 : Date du jour -->
+    <fieldset style="margin-bottom:1.5rem;">
+      <legend>② Affichage de la date du jour</legend>
+      <div class="btn-row" style="margin-top:0.75rem;">
+        <button class="btn btn-warning" onclick="afficherDate()">Afficher la date</button>
+      </div>
+      <div class="output-grid">
+        <div class="output-box">
+          <h3>Date complète</h3>
+          <div class="output-val" id="out-date">—</div>
+        </div>
+        <div class="output-box">
+          <h3>Heure actuelle</h3>
+          <div class="output-val" id="out-heure">—</div>
+        </div>
+      </div>
+    </fieldset>
+
+    <!-- Fn3 : Recherche dans un Array -->
+    <fieldset>
+      <legend>③ Recherche dans un tableau d'entiers</legend>
+      <p style="color:var(--muted);font-size:0.78rem;margin:0.75rem 0 1rem;">
+        Tableau : <code style="color:var(--accent);">[3, 7, 12, 25, 41, 58, 63, 77, 88, 99]</code>
+      </p>
+      <div class="array-display" id="array-visual">
+        <!-- rempli par JS au chargement -->
+      </div>
+      <div class="grid">
+        <div class="field">
+          <label for="search-val">Valeur à rechercher</label>
+          <input type="number" id="search-val" placeholder="ex : 25" step="1" />
+        </div>
+        <div class="field" style="justify-content:flex-end;">
+          <button class="btn btn-danger" onclick="rechercherElement()">Vérifier l'existence</button>
+        </div>
+      </div>
+      <div class="output-grid">
+        <div class="output-box">
+          <h3>Résultat booléen</h3>
+          <div class="output-val" id="out-bool">—</div>
+        </div>
+        <div class="output-box">
+          <h3>Message</h3>
+          <div class="output-val" id="out-msg">—</div>
+        </div>
+      </div>
+    </fieldset>
+  </div>
+
+</div><!-- /wrapper -->
+
+<script>
+  /* ==============================================
+     CONSTANTE : tableau d'entiers
+  ============================================== */
+  const TABLEAU = [3, 7, 12, 25, 41, 58, 63, 77, 88, 99];
+
+  /* Afficher visuellement le tableau au chargement */
+  (function renderArray() {
+    const container = document.getElementById('array-visual');
+    TABLEAU.forEach(n => {
+      const span = document.createElement('span');
+      span.className = 'array-tag';
+      span.id = 'tag-' + n;
+      span.textContent = n;
+      container.appendChild(span);
+    });
+  })();
+
+  /* ==============================================
+     FONCTION 1 — Calcul de la taxe (17%)
+     Entrée : prix (number)
+     Sortie : taxe et prix TTC affichés dans le DOM
+  ============================================== */
+  function calculerTaxe() {
+    const prix = parseFloat(document.getElementById('prix-input').value);
+    const outHT   = document.getElementById('out-ht');
+    const outTaxe = document.getElementById('out-taxe');
+    const outTTC  = document.getElementById('out-ttc');
+
+    if (isNaN(prix) || prix < 0) {
+      outHT.className   = 'output-val error';
+      outTaxe.className = 'output-val error';
+      outTTC.className  = 'output-val error';
+      outHT.textContent   = 'Erreur';
+      outTaxe.textContent = '—';
+      outTTC.textContent  = 'Entrez un prix valide';
+      return;
+    }
+
+    const TAUX = 0.17;
+    const taxe = prix * TAUX;
+    const ttc  = prix + taxe;
+    const fmt  = n => n.toLocaleString('fr-FR', { minimumFractionDigits: 2 }) + ' FCFA';
+
+    outHT.className   = 'output-val';
+    outTaxe.className = 'output-val';
+    outTTC.className  = 'output-val';
+
+    outHT.textContent   = fmt(prix);
+    outTaxe.textContent = fmt(taxe);
+    outTTC.textContent  = fmt(ttc);
+  }
+
+  /* ==============================================
+     FONCTION 2 — Affichage de la date du jour
+     Entrée : aucune
+     Sortie : date et heure formatées affichées
+  ============================================== */
+  function afficherDate() {
+    const maintenant = new Date();
+
+    const optionsDate = {
+      weekday: 'long', year: 'numeric',
+      month: 'long',   day: 'numeric'
+    };
+    const optionsHeure = {
+      hour: '2-digit', minute: '2-digit', second: '2-digit'
+    };
+
+    const dateStr  = maintenant.toLocaleDateString('fr-FR', optionsDate);
+    const heureStr = maintenant.toLocaleTimeString('fr-FR', optionsHeure);
+
+    // Capitaliser la première lettre
+    document.getElementById('out-date').textContent  =
+      dateStr.charAt(0).toUpperCase() + dateStr.slice(1);
+    document.getElementById('out-heure').textContent = heureStr;
+  }
+
+  /* ==============================================
+     FONCTION 3 — Vérification d'existence dans un Array
+     Entrée : valeur (number)
+     Sortie : true ou false (booléen)
+  ============================================== */
+  function rechercherElement() {
+    const valeur   = parseInt(document.getElementById('search-val').value, 10);
+    const outBool  = document.getElementById('out-bool');
+    const outMsg   = document.getElementById('out-msg');
+
+    // Réinitialiser la surbrillance
+    TABLEAU.forEach(n => {
+      const tag = document.getElementById('tag-' + n);
+      if (tag) tag.classList.remove('found');
+    });
+
+    if (isNaN(valeur)) {
+      outBool.className = 'output-val error';
+      outMsg.className  = 'output-val error';
+      outBool.textContent = 'Erreur';
+      outMsg.textContent  = 'Entrez un entier valide.';
+      return;
+    }
+
+    const existe = TABLEAU.includes(valeur); // retourne true ou false
+
+    outBool.className = 'output-val';
+    outMsg.className  = 'output-val';
+    outBool.textContent = String(existe);   // "true" ou "false"
+
+    if (existe) {
+      outMsg.textContent = `✓ ${valeur} existe dans le tableau.`;
+      const tag = document.getElementById('tag-' + valeur);
+      if (tag) tag.classList.add('found');
+    } else {
+      outMsg.className  = 'output-val warning';
+      outMsg.textContent = `✗ ${valeur} n'existe pas dans le tableau.`;
+    }
+
+    return existe; // valeur booléenne retournée
+  }
+</script>
+
+</body>
+</html>
